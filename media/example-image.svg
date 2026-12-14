@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title description">
+  <title id="title">Example project image</title>
+  <desc id="description">A sample media card showing where to place a project image.</desc>
+  <rect width="960" height="540" fill="#171c22"/>
+  <path d="M0 430 230 220l145 135 180-210 405 395H0Z" fill="#263441"/>
+  <circle cx="720" cy="145" r="58" fill="#f2a33c"/>
+  <text x="48" y="470" fill="#e9ecef" font-family="sans-serif" font-size="34">Replace this sample with your project image</text>
+</svg>
